@@ -1,4 +1,4 @@
-Moved to [codeberg](https://codeber.org/guillata/deecer-tui)
+Moved to [codeberg](https://codeberg.org/guillata/deecer-tui)
 
 ---
 
